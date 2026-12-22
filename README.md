@@ -30,7 +30,7 @@ Developer from Brazil. I design small, complete products and build them with AI 
   </tr>
 </table>
 
-Each project has automated checks, technical documentation and a README in English and Portuguese.
+Each project works in English and Portuguese, with automated checks and technical documentation.
 
 ## Contact
 
