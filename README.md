@@ -25,7 +25,7 @@ Developer from Brazil. I design small, complete products and build them with AI 
       <br><b><a href="https://github.com/gustavodias-hash/navalha-norte">Navalha Norte</a></b>
       <br>Landing page for a fictional barbershop, with 100 in the four categories of PageSpeed Insights on mobile.
       <br><sub>HTML, CSS and JavaScript, with no framework</sub>
-      <br><a href="https://navalha-norte.gustavoabreudias86.workers.dev">Live site</a>
+      <br><a href="https://navalha-norte.gustavoabreudias86.workers.dev/en/">Live site</a>
     </td>
   </tr>
 </table>
