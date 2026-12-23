@@ -31,7 +31,3 @@ Developer from Brazil. I design small, complete products and build them with AI 
 </table>
 
 Each project works in English and Portuguese, with automated checks and technical documentation.
-
-## Contact
-
-[gustavoabreudias86@gmail.com](mailto:gustavoabreudias86@gmail.com)
